@@ -48,7 +48,7 @@
     - I have check [this](https://www.programiz.com/python-programming/package) article. There is a __init__.py in every module. What is that?
     - [This](https://packaging.python.org/tutorials/packaging-projects/) article explains the pip packaging procedure fully.
     - Read about [this](https://docs.python.org/3/tutorial/modules.html#packages)
-    - Implemented the [setup.py](setup.py). Will see the results. Unfourtunatelly I can not make it. I am tired. Will look at it with a fresh mind.
+    - Implemented the [setup.py](https://github.com/hakanonal/mastermind/blob/main/setup.py). Will see the results. Unfourtunatelly I can not make it. I am tired. Will look at it with a fresh mind.
 
 
     
